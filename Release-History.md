@@ -1,4 +1,4 @@
-**[Build 8024 - v0.9.1 (2021.12.20)](https://github.com/djp952/hdhomeruntray/releases/tag/0.9.1)**   
+**[Build 8025 - v0.9.1 (2021.12.21)](https://github.com/djp952/hdhomeruntray/releases/tag/0.9.1)**   
 [Release Notes](https://github.com/djp952/hdhomeruntray/discussions/29)   
 * Initial Public Beta   
 * Change the IP address label in the device to a hyperlink that opens the device web page
