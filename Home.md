@@ -1,6 +1,13 @@
 ## HDHomeRun Status Monitor
 __HDHomeRun Status Monitor__ is ... words.  It does stuff.  Documentation is hard.
 
+## System Requirements
+#### Operating System
+* Microsoft® Windows® 7 with Service Pack 1
+* Microsoft® Windows® 10
+* Microsoft® Windows® 11
+> Some visual elements of the application may differ in appearance across Operating Systems
+
 ## Current Release
 | Operating System | Platform | Version | Link|
 | :---: | :---: | :---: | :--- |
