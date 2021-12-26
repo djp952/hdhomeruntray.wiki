@@ -1,5 +1,15 @@
 ## HDHomeRun Status Monitor
-__HDHomeRun Status Monitor__ is ... words.  It does stuff.
+__HDHomeRun Status Monitor__ is ... words.  It does stuff.  Documentation is hard.
+
+## Current Release
+| Operating System | Platform | Version | Link|
+| :---: | :---: | :---: | :--- |
+| [[images/windows-small.svg]] | 32-bit (x86) | 0.9.2 | [hdhomerunstatusmonitor-0.9.2.8029-x86.msi](https://github.com/djp952/hdhomeruntray/releases/download/0.9.2/hdhomerunstatusmonitor-0.9.2.8029-x86.msi) |
+| [[images/windows-small.svg]] | 64-bit (x64) | 0.9.2 | [hdhomerunstatusmonitor-0.9.2.8029-x64.msi](https://github.com/djp952/hdhomeruntray/releases/download/0.9.2/hdhomerunstatusmonitor-0.9.2.8029-x64.msi) |
+   
+[Release History](https://github.com/djp952/hdhomeruntray/wiki/Release-History)
+
+Work in progress stuff ...
 
 ### Tray Icon
 The __Tray Icon__ provides a visual representation of the overall status of the HDHomeRun system. The Tray Icon image is periodically refreshed based on the configured __Device Discovery Interval__ (todo: link to settings page when available):
