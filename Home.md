@@ -6,7 +6,10 @@ __HDHomeRun Status Monitor__ is ... words.  It does stuff.  Documentation is har
 * Microsoft® Windows® 7 with Service Pack 1
 * Microsoft® Windows® 10
 * Microsoft® Windows® 11
-> Some visual elements of the application may differ in appearance across Operating Systems
+
+#### .NET Framework 4 Runtime ([Download .NET Framework 4 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48))
+* v4.6.2 - v4.8.0 <sup>1</sup>
+> <sup>1</sup> Windows 10 'Anniversary Update' (1607) and all later versions of Windows 10 / Windows 11 include the required .NET Framework 4 runtime support by default as part of the Operating System.
 
 ## Current Release
 | Operating System | Platform | Version | Link|
