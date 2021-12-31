@@ -1,4 +1,4 @@
-| Double-click the downloaded `.MSI` file to launch the installer | [[images/install-jarvis/system-settings.png]] |
+| Double-click the downloaded `.MSI` file to launch the installer | [[images/install-win7/install-splash.png]] |
 | :--- | :---: |
 | __Select `Add-ons`__ | [[images/install-jarvis/settings-addon.png]] |
 | __Select `Install from zip file`__ | [[images/install-jarvis/addon-zipfile.png]] |
