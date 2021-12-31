@@ -1,28 +1,9 @@
-| Double-click the downloaded `.MSI` file to launch the installer | [[images/install-win7/install-splash.png]] |
+| __Launch the downloaded `.MSI` file and select `Next`__ | [[images/install-win7/install-splash.png]] |
 | :--- | :---: |
-| __Select `Add-ons`__ | [[images/install-jarvis/settings-addon.png]] |
-| __Select `Install from zip file`__ | [[images/install-jarvis/addon-zipfile.png]] |
-| __Navigate to the location of the `.zip` file and select it__ | [[images/install-jarvis/zipfile-select.png]] |
-| __Navigate back (BACKSPACE) to `Change your Settings` and select `TV`__ | [[images/install-jarvis/settings-tv.png]] |
-| __Toggle `General` / `Enabled` to ON__ | [[images/install-jarvis/tv-enabled.png]] |
-| __Navigate back to `HOME` and verify that `TV` is now accessible__ | [[images/install-jarvis/home-tv.png]] |
-
-## .APK ADD-ON PACKAGES
-[[images/android-small.svg]]   
-> DISCLAIMERS: The provided .APK add-on packages are repackaged versions of the official Kodi APK distributions with this PVR Client pre-installed. While no changes are made to Kodi, the packages are re-signed with a different private key and renamed to indicate that they should be considered as an unofficial fork of Kodi. These APKs are not eligible for updates via the Google Play Store and can only be updated by side-loading a newer version of the APK with the same private key and naming convention. There is no upgrade path from the provided .APK add-on packages to Kodi 18 "Leia".   
-
-| __Locate and enable `Allow installation of apps from unknown sources` <sup>\*</sup>__<br><br><sup>\*</sup> Location and description of this setting will vary among android versions | [[images/install-android-jarvis/allow-unknown-sources.png]] |
-| :--- | :---: |
-| __Download the appropriate APK from the [Downloads for Kodi Jarvis](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads-for-Kodi-Jarvis) page__ | [[images/install-android-jarvis/download-apk.png]] |
-| __Install the downloaded APK__ | [[images/install-android-jarvis/install-apk.png]] |
-| __Launch `Kodi`__ | [[images/install-android-jarvis/launch-kodi.png]] |
-| __Select `SYSTEM` / `Settings`__ | [[images/install-android-jarvis/system-settings.png]] |
-| __Select `Add-ons`__ | [[images/install-android-jarvis/settings-addon.png]] |
-| __Select `My add-ons`__ | [[images/install-android-jarvis/addons-myaddons.png]] |
-| __Select `PVR clients`__ | [[images/install-android-jarvis/addons-myaddons-pvr.png]] |
-| __Select `HDHomeRun DVR PVR Client`__ | [[images/install-android-jarvis/myaddons-zuki.png]] |
-| __Select `Enable`__ | [[images/install-android-jarvis/zuki-enable.png]] |
-| __Navigate back (BACKSPACE) to `Change your Settings` and select `TV`__ | [[images/install-android-jarvis/settings-tv.png]] |
-| __Toggle `General` / `Enabled` to ON__ | [[images/install-android-jarvis/tv-enabled.png]] |
-| __Navigate back to `HOME` and verify that `TV` is now accessible__ | [[images/install-android-jarvis/home-tv.png]] |
-
+| __If prompted with a `User Account Control` dialog, select `Yes`__ | [[images/install-win7/install-uacprompt.png]] |
+| __When the installation completes, select `Finish`__ | [[images/install-win7/install-finish.png]] |
+| __Locate `HDHomeRun Status Monitor` in the `Start Menu` and run it__ | [[images/install-win7/install-startmenu.png]] |
+| __Locate the `Up Arrow` in the Windows 7 `System Tray` and click it. Click the `Customize...` link to open `Notification Area Icons`__ | [[images/install-win7/install-opentray.png]] |
+| __Locate `HDHomeRun Status Monitor` and change the setting to `Show icon and notifications`.  Click `OK` to close `Notification Area Icons`__ | [[images/install-win7/install-dockicon.png]] |
+| __If you want the application to start automatically at login, click on the `HDHomeRun Status Monitor` tray icon to open the application. Click on the gear icon to open the `Settings` dialog. Locate the `Start Automatically` setting, and change the setting to `Enabled`__ | [[images/install-win7/install-startautomatically.png]] |
+| __Click on the `Unpin` button to collapse the application back to the `System Tray`__ | [[images/install-win7/install-unpin.png]] |
