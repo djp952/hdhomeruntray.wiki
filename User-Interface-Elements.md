@@ -12,23 +12,23 @@
 [[images/uielements/tunerdeviceform.png]]   
 
 ## Storage Device Status
-| `Storage Device Status` is accessed by clicking on an HDHomeRun device in [Device Status (Pinned)](#device-status-pinned) that is represented by a single virtual LED indicator | [[images/uielements/storagedeviceform-open.png]] | 
+| `Storage Device Status` is accessed by clicking on an HDHomeRun device in [Device Status (Pinned)](#device-status-pinned) that is represented by a single virtual LED indicator: | [[images/uielements/storagedeviceform-open.png]] | 
 | :--- | :---: |
 
 #### Header
-| blah | [[images/uielements/storagedeviceform-header.png]] | 
+| The `Storage Device Status Header` displays the reported HDHomeRun Storage Device `Name` and `UUID`, as well as a clickable link to access the `Storage Device` web page: | [[images/uielements/storagedeviceform-header.png]] | 
 | :--- | :---: |
 
-#### Playback Status Indicator
-| blah | [[images/uielements/storagedeviceform-playback.png]] | 
+#### Playback Indicator
+| The `Storage Device Playback Indicator` ... TODO | [[images/uielements/storagedeviceform-playback.png]] | 
 | :--- | :---: |
 
-#### Live Buffer Status Indicator
-| blah | [[images/uielements/storagedeviceform-livebuffer.png]] | 
+#### Live Buffer Indicator
+| The `Storage Device Live Buffer Indicator` ... TODO| [[images/uielements/storagedeviceform-livebuffer.png]] | 
 | :--- | :---: |
 
-#### Recording Status Indicator
-| blah | [[images/uielements/storagedeviceform-recording.png]] | 
+#### Recording  Indicator
+| The `Storage Device Recording Indicator` ... TODO | [[images/uielements/storagedeviceform-recording.png]] | 
 | :--- | :---: |
 
 #### Footer
