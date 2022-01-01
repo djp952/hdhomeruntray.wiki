@@ -12,8 +12,8 @@
 [[images/uielements/tunerdeviceform.png]]   
 
 ### Storage Device Status
-[[images/uielements/storagedeviceform.png]]   
-__Storage Device Status__ 
+| Storage Device Status is accessed by clicking on an HDHomeRun device in [Device Status (Pinned)](#device-status-pinned) that is represented by a single virtual LED indicator | [[images/uielements/storagedeviceform.png]] | 
+| :--- | :---: |
 
 ### Settings
 [[images/uielements/settingsform.png]]   
