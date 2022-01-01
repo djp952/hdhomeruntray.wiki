@@ -3,16 +3,17 @@
 ### Tray Icon
 
 ### Device Status
-[[images/uielements/popupform.png]]
+[[images/uielements/popupform.png]]   
 
 ### Device Status (Pinned)
-[[images/uielements/popupform-pinned.png]]
+[[images/uielements/popupform-pinned.png]]   
 
 ### Tuner Device Status
-[[images/uielements/tunerdeviceform.png]]
+[[images/uielements/tunerdeviceform.png]]   
 
 ### Storage Device Status
-[[images/uielements/storagedeviceform.png]]
+[[images/uielements/storagedeviceform.png]]   
+__Storage Device Status__ 
 
 ### Settings
-[[images/uielements/settingsform.png]]
+[[images/uielements/settingsform.png]]   
