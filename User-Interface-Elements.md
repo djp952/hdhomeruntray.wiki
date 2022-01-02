@@ -15,6 +15,13 @@
 [[images/uielements/storagedeviceform.png]]   
 _Storage Device Status Form_   
    
+<table>
+<tr>
+<td>`Storage Device Status` is accessed by clicking on an HDHomeRun device in [Device Status (Pinned)](#device-status-pinned) that is represented by a single virtual LED indicator</td>
+<td>[[images/uielements/storagedeviceform-open.png]]</td>
+</tr>
+</table>
+   
 | `Storage Device Status` is accessed by clicking on an HDHomeRun device in [Device Status (Pinned)](#device-status-pinned) that is represented by a single virtual LED indicator | [[images/uielements/storagedeviceform-open.png]] | 
 | :--- | :---: |
 | The __`Header`__ displays the reported HDHomeRun Storage Device name and UUID, as well as a clickable link to access the storage device web page | [[images/uielements/storagedeviceform-header.png]] | 
