@@ -17,8 +17,8 @@ _Storage Device Status Form_
    
 <table>
 <tr>
-<td>`Storage Device Status` is accessed by clicking on an HDHomeRun device in [Device Status (Pinned)](#device-status-pinned) that is represented by a single virtual LED indicator</td>
-<td>[[images/uielements/storagedeviceform-open.png]]</td>
+<td><strong><code>Storage Device Status</code></strong> is accessed by clicking on an HDHomeRun device in <strong><a href="#device-status-pinned">Device Status (Pinned)</a></strong> that is represented by a single virtual LED indicator</td>
+<td width='50%'>[[images/uielements/storagedeviceform-open.png]]</td>
 </tr>
 </table>
    
