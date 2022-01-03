@@ -2,20 +2,13 @@
 
 ## Tray Icon
 <table>
-<tr><th colspan='2'>The <strong><code>Tray Icon</code></strong> provides a visual representation of the overall status of the HDHomeRun system</th></tr>
-<tr><td>The <strong><code>Virtual LED Panel</code></strong> is accessed by hovering the mouse over the <strong><a href="#tray-icon">Tray Icon</a></strong></td><td width='60%'>[[images/uielements/popupform-hover.png]]</td></tr>
+<tr><th>Windows Light Mode</th><th>Windows Dark Mode <sup>1</sup></th><th>System Status Indicator</th></tr>
+<tr><td>[[images/uielements/trayicon-gray-dark.png]]</td><td>[[images/uielements/trayicon-gray-light.png]]</td><td>HDHomeRun system is <strong><code>Idle</strong></code></td></tr>
+<tr><td>[[images/uielements/trayicon-green-dark.png]]</td><td>[[images/uielements/trayicon-green-light.png]]</td><td>HDHomeRun system is <strong><code>Active</strong></code></td></tr>
+<tr><td>[[images/uielements/trayicon-red-dark.png]]</td><td>[[images/uielements/trayicon-red-light.png]]</td><td>HDHomeRun system is <strong><code>Active and Recording</strong></code></td></tr>
 </table>
 
-The __Tray Icon__ provides a visual representation of the overall status of the HDHomeRun system
-
-| Windows Light Mode | Windows Dark Mode <sup>1</sup> | System Status Indicator |
-| :---: | :---: | :--- |
-| [[images/uielements/trayicon-gray-dark.png]] | [[images/uielements/trayicon-gray-light.png]] | HDHomeRun system is __Idle__ |
-| [[images/uielements/trayicon-green-dark.png]] | [[images/uielements/trayicon-green-light.png]] | HDHomeRun system is __Active__ |
-| [[images/uielements/trayicon-red-dark.png]] | [[images/uielements/trayicon-red-light.png]] | HDHomeRun System is __Active and Recording__ <sup>2</sup>|
-
-> <sup>1</sup> The __Windows Dark Mode__ icon is not applicable to Windows 7 platforms   
-> <sup>2</sup> The __Active and Recording__ System Status Indicator is not applicable to HDHomeRun systems that lack a detected __HDHomeRun RECORD__ device   
+> <sup>1</sup> __Windows Dark Mode__ icon is not applicable to Windows 7   
 
 ## Virtual LED Panel
 <table>
