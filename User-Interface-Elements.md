@@ -1,7 +1,12 @@
 > All screen shots and images in this section, unless otherwise indicated, represent the application running on Windows 11 in Light mode at 125% scaling (120dpi). Elements such as colors, fonts, and symbols will vary depending on the Operating System and selected theme(s).
 
 ## Tray Icon
-The __Tray Icon__ provides a visual representation of the overall status of the HDHomeRun system. The Tray Icon image is periodically refreshed based on the configured __Device Discovery Interval__ (todo: link to settings page when available):
+<table>
+<tr><th colspan='2'>The <strong><code>Tray Icon</code></strong> provides a visual representation of the overall status of the HDHomeRun system</th></tr>
+<tr><td>The <strong><code>Virtual LED Panel</code></strong> is accessed by hovering the mouse over the <strong><a href="#tray-icon">Tray Icon</a></strong></td><td width='60%'>[[images/uielements/popupform-hover.png]]</td></tr>
+</table>
+
+The __Tray Icon__ provides a visual representation of the overall status of the HDHomeRun system
 
 | Windows Light Mode | Windows Dark Mode <sup>1</sup> | System Status Indicator |
 | :---: | :---: | :--- |
