@@ -48,4 +48,7 @@
 </table>
    
 ## Settings
-[[images/uielements/settingsform.png]]   
+<table>
+<tr><th colspan='2'>[[images/uielements/settingsform.png]]</th></tr>
+<tr><td>TODO - Settings will be changing for initial release</td><td></td></tr>
+</table>
