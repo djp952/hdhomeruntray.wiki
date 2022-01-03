@@ -3,10 +3,16 @@
 ## Tray Icon
 
 ## Virtual LED Panel
-[[images/uielements/popupform.png]]   
+<table>
+<tr><th colspan='2'>[[images/uielements/popupform.png]]   </th></tr>
+<tr><td>The <strong><code>Virtual LED Panel</code></strong> is accessed by hovering the mouse over the <strong><a href="#tray-icon">Tray Icon</a></strong></td><td width='60%'>[[images/uielements/popupform-hover.png]]</td></tr>
+</table>
 
 ## Virtual LED Panel (Pinned)
-[[images/uielements/popupform-pinned.png]]   
+<table>
+<tr><th colspan='2'>[[images/uielements/popupform-pinned.png]]   </th></tr>
+<tr><td>The <strong><code>Virtual LED Panel (Pinned)</code></strong> is accessed by clicking on the <strong><a href="#tray-icon">Tray Icon</a></strong></td><td width='60%'>[[images/uielements/popupform-pinned-click.png]]</td></tr>
+</table>
 
 ## Tuner Device Status
 <table>
