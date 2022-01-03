@@ -8,7 +8,7 @@
 <tr><td>[[images/uielements/trayicon-red-dark.png]]</td><td>[[images/uielements/trayicon-red-light.png]]</td><td>HDHomeRun system is <strong><code>Active and Recording</strong></code></td></tr>
 </table>
 
-> <sup>1</sup> __Windows Dark Mode__ icon is not applicable to Windows 7   
+> <sup>1</sup> __Windows Dark Mode__ is not applicable to Windows 7   
 
 ## Virtual LED Panel
 <table>
