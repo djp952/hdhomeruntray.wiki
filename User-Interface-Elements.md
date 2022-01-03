@@ -11,14 +11,14 @@
 ## Tuner Device Status
 <table>
 <tr><th colspan='2'>[[images/uielements/tunerdeviceform.png]]</th></tr>
-<tr><td><strong><code>Storage Device Status</code></strong> is accessed by clicking on an HDHomeRun device in <strong><a href="#device-status-pinned">Device Status (Pinned)</a></strong> that is represented by a single virtual LED indicator</td><td width='60%'>[[images/uielements/storagedeviceform-open.png]]</td></tr>
-<tr><td>The <strong><code>Header</code></strong> displays the reported HDHomeRun Storage Device name and UUID, as well as a clickable link to access the storage device web page</td><td>[[images/uielements/storagedeviceform-header.png]]</td></tr> 
-<tr><td>A <strong><code>Playback</code></strong> indicator will be displayed for each active playback of a DVR recording. The program name and season/episode information (when available) will be displayed along with the IP address of the client accessing the DVR recording</td><td>[[images/uielements/storagedeviceform-playback.png]]</td></tr>
-<tr><td>A <strong><code>Live Buffer</code></strong> indicator will be displayed for each active DVR live buffer. The name of the live buffer (always 'Live channel XXX') and the IP address of the client that is accessing the live buffer will be displayed</td><td>[[images/uielements/storagedeviceform-livebuffer.png]]</td></tr>
-<tr><td>A <strong><code>Recording</code></strong> indicator will be displayed for each active DVR recording. The program name and season/episode information (when available) will be displayed</td><td>[[images/uielements/storagedeviceform-recording.png]]</td></tr>
-<tr><td>An <strong><code>Idle</code></strong> indicator will be displayed if there are no <strong><code>Playback</code></strong>, <strong><code>Live Buffer</code></strong>, or <strong><code>Recording</code></strong> indicators to show</td><td>[[images/uielements/storagedeviceform-idle.png]]</td></tr>
-<tr><td>The <strong><code>Footer</code></strong> displays the version of the storage engine software and the amount of free space remaining on the device </td><td>[[images/uielements/storagedeviceform-footer.png]]</td></tr>
-</table>
+<tr><td><strong><code>Tuner Device Status</code></strong> is accessed by clicking on an HDHomeRun device in <strong><a href="#device-status-pinned">Device Status (Pinned)</a></strong> that is represented by two or more virtual LED indicators</td><td width='60%'>[[images/uielements/storagedeviceform-open.png]]</td></tr>
+<tr><td>The <strong><code>Header</code></strong> displays the reported HDHomeRun Tuner Device name, model number, Device ID, and IP address. The IP address is a clickable link that accesses the tuner device web page</td><td>[[images/uielements/tunerdeviceform-header.png]]</td></tr> 
+<tr><td>An <strong><code>Active</code></strong> tuner will be expanded to display the tuned virtual channel name or number, a signal meter, the target client IP address, and the network data rate to that target client</td><td>[[images/uielements/tunerdeviceform-active.png]]</td></tr>
+<tr><td>An <strong><code>Idle</code></strong> tuner will remain collapsed and simply indicate 'Idle'</td><td>[[images/uielements/tunerdeviceform-idle.png]]</td></tr>
+<tr><td>The <strong><code>Footer</code></strong> displays the firmware version of the tuner device, and optionally an 'Update Available' link to the tuner device web page if it has reported there is an available firmware update <sup>1</sup></td><td>[[images/uielements/tunerdeviceform-footer.png]]</td></tr>
+</table>   
+
+> <sup>1</sup> Update Available link is not applicable to Legacy HDHomeRun tuner devices
 
 ## Storage Device Status
 <table>
