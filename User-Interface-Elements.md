@@ -12,6 +12,7 @@
 <table>
 <tr><th colspan='2'>[[images/uielements/popupform-pinned.png]]   </th></tr>
 <tr><td>The <strong><code>Virtual LED Panel (Pinned)</code></strong> is accessed by clicking on the <strong><a href="#tray-icon">Tray Icon</a></strong></td><td width='60%'>[[images/uielements/popupform-pinned-click.png]]</td></tr>
+<tr><td>The <strong><code>Virtual LED Panel (Pinned)</code></strong> is closed by clicking on the <strong><code>Unpin</code></strong> button</td><td width='60%'>[[images/uielements/popupform-pinned-unpin.png]]</td></tr>
 </table>
 
 ## Tuner Device Status
