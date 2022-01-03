@@ -1,6 +1,16 @@
 > All screen shots and images in this section, unless otherwise indicated, represent the application running on Windows 11 in Light mode at 125% scaling (120dpi). Elements such as colors, fonts, and symbols will vary depending on the Operating System and selected theme(s).
 
 ## Tray Icon
+The __Tray Icon__ provides a visual representation of the overall status of the HDHomeRun system. The Tray Icon image is periodically refreshed based on the configured __Device Discovery Interval__ (todo: link to settings page when available):
+
+| Windows Light Mode | Windows Dark Mode <sup>1</sup> | System Status Indicator |
+| :---: | :---: | :--- |
+| [[images/uielements/trayicon-gray-dark.png]] | [[images/uielements/trayicon-gray-light.png]] | HDHomeRun system is __Idle__ |
+| [[images/uielements/trayicon-green-dark.png]] | [[images/uielements/trayicon-green-light.png]] | HDHomeRun system is __Active__ |
+| [[images/uielements/trayicon-red-dark.png]] | [[images/uielements/trayicon-red-light.png]] | HDHomeRun System is __Active and Recording__ <sup>2</sup>|
+
+> <sup>1</sup> The __Windows Dark Mode__ icon is not applicable to Windows 7 platforms   
+> <sup>2</sup> The __Active and Recording__ System Status Indicator is not applicable to HDHomeRun systems that lack a detected __HDHomeRun RECORD__ device   
 
 ## Virtual LED Panel
 <table>
