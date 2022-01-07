@@ -1,3 +1,14 @@
+**[Build 8039 - v0.9.3 (2022.01.04)](https://github.com/djp952/hdhomeruntray/releases/tag/0.9.3)**   
+[Release Notes](https://github.com/djp952/hdhomeruntray/discussions/40)   
+* Public Beta 3
+* Fix problem with tray icon becoming unresponsive after sleep/wake (__[Issue 25](https://github.com/djp952/hdhomeruntray/issues/25)__)
+* Implement checkbox on setup finish page to optionally launch the application (__[Issue 38](https://github.com/djp952/hdhomeruntray/issues/38)__)
+* Reduce the number of times CreateGraphics() is called, it was accounting for 5% of the total execution time
+* Remove erroneous Debug.WriteLine() artifact from prior testing efforts
+* Update build tools dependency (__[Issue 34](https://github.com/djp952/hdhomeruntray/issues/34)__)
+* Upgrade to Visual Studio 2022 (__[Issue 21](https://github.com/djp952/hdhomeruntray/issues/21)__)
+* Add 'Unpin Automatically' setting (__[Issue 31](https://github.com/djp952/hdhomeruntray/issues/31)__)
+   
 **[Build 8029 - v0.9.2 (2021.12.25)](https://github.com/djp952/hdhomeruntray/releases/tag/0.9.2)**   
 [Release Notes](https://github.com/djp952/hdhomeruntray/discussions/33)   
 * Public Beta 2
