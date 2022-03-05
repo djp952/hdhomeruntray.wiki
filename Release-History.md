@@ -1,3 +1,22 @@
+**[Build 8098 - v0.9.9 (2022.03.04)](https://github.com/djp952/hdhomeruntray/releases/tag/0.9.9)**   
+[Release Notes](https://github.com/djp952/hdhomeruntray/discussions/59)   
+* Final Public Beta
+* Update libhdhomerun to v20220203 (__[Issue 25](https://github.com/djp952/hdhomeruntray/issues/25)__)
+* Ensure PopupForm is activated when shown to try and ensure the deactivate event will fire (__[Issue 51](https://github.com/djp952/hdhomeruntray/issues/51)__)
+* Fix tray icon not coming back after events that recreate the taskbar (__[Issue 48](https://github.com/djp952/hdhomeruntray/issues/48)__)
+* Rename and reorder settings to expected final strings
+* Use a FixedToolWindow border for forms on Windows 10 (__[Issue 54](https://github.com/djp952/hdhomeruntray/issues/54)__)
+* Fix window placement and alignment behaviors for top, right, and left aligned taskbars (__[Issue 44](https://github.com/djp952/hdhomeruntray/issues/44)__)
+      
+**[Build 8046 - v0.9.4 (2022.01.11)](https://github.com/djp952/hdhomeruntray/releases/tag/0.9.4)**   
+[Release Notes](https://github.com/djp952/hdhomeruntray/discussions/50)   
+* Public Beta 4
+* Fix MSI installer background being primarily black in color on Windows 7 (__[Issue 45](https://github.com/djp952/hdhomeruntray/issues/45)__)
+* Fix tray icon 'theme' (white/black) when Windows is configured for High Contrast Mode (__[Issue 43](https://github.com/djp952/hdhomeruntray/issues/43)__)
+* Implement accessible device status color set to support users with color vision deficiency (__[Issue 42](https://github.com/djp952/hdhomeruntray/issues/42)__)
+* Implement Dark Mode theme for the application (__[Issue 4](https://github.com/djp952/hdhomeruntray/issues/4)__)
+* Fix ampersand escaping for channel and program names (__[Issue 41](https://github.com/djp952/hdhomeruntray/issues/41)__)
+   
 **[Build 8039 - v0.9.3 (2022.01.04)](https://github.com/djp952/hdhomeruntray/releases/tag/0.9.3)**   
 [Release Notes](https://github.com/djp952/hdhomeruntray/discussions/40)   
 * Public Beta 3
