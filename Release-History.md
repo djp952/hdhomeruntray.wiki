@@ -1,3 +1,10 @@
+**[Build 8113 - v1.0.0 (2022.03.19)](https://github.com/djp952/hdhomeruntray/releases/tag/1.0.0)**   
+[Release Notes](https://github.com/djp952/hdhomeruntray/discussions/63)   
+* Fix transparent background problem on Windows 11 (__[Issue 56](https://github.com/djp952/hdhomeruntray/issues/56)__)
+* Add hidden ShowTunerTools option and associated controls (__[Issue 60](https://github.com/djp952/hdhomeruntray/issues/60)__)
+* Fix decoding of UTF-8 encoded channel names from libhdhomerun strings (__[Issue 61](https://github.com/djp952/hdhomeruntray/issues/61)__)
+* Fix unhandled exception when a JSON query task is cancelled (__[Issue 60](https://github.com/djp952/hdhomeruntray/issues/60)__)
+      
 **[Build 8098 - v0.9.9 (2022.03.04)](https://github.com/djp952/hdhomeruntray/releases/tag/0.9.9)**   
 [Release Notes](https://github.com/djp952/hdhomeruntray/discussions/59)   
 * Final Public Beta
