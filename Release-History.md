@@ -1,3 +1,8 @@
+**[Build 8237 - v1.1.0 (2022.07.21)](https://github.com/djp952/hdhomeruntray/releases/tag/1.1.0)**   
+[Release Notes](https://github.com/djp952/hdhomeruntray/discussions/67)   
+* Fix Task Manager Startup tab showing "Program" as the application path (__[Issue 65](https://github.com/djp952/hdhomeruntray/issues/65)__)
+* Make RECORD engine available storage space indicator dynamic (__[Issue 66](https://github.com/djp952/hdhomeruntray/issues/66)__)
+    
 **[Build 8113 - v1.0.0 (2022.03.19)](https://github.com/djp952/hdhomeruntray/releases/tag/1.0.0)**   
 [Release Notes](https://github.com/djp952/hdhomeruntray/discussions/63)   
 * Fix transparent background problem on Windows 11 (__[Issue 56](https://github.com/djp952/hdhomeruntray/issues/56)__)
