@@ -14,8 +14,8 @@ __HDHomeRun Status Monitor__ is ... words.  It does stuff.  Documentation is har
 ## Current Release
 | Operating System | Platform | Version | Link|
 | :---: | :---: | :---: | :--- |
-| [[images/windows-small.svg]] | 32-bit (x86) | 1.0.0 | [hdhomerunstatusmonitor-1.0.0.8113-x86.msi](https://github.com/djp952/hdhomeruntray/releases/download/1.0.0/hdhomerunstatusmonitor-1.0.0.8113-x86.msi) |
-| [[images/windows-small.svg]] | 64-bit (x64) | 1.0.0 | [hdhomerunstatusmonitor-1.0.0.8113-x64.msi](https://github.com/djp952/hdhomeruntray/releases/download/1.0.0/hdhomerunstatusmonitor-1.0.0.8113-x64.msi) |
+| [[images/windows-small.svg]] | 32-bit (x86) | 1.1.0 | [hdhomerunstatusmonitor-1.1.0.8237-x86.msi](https://github.com/djp952/hdhomeruntray/releases/download/1.1.0/hdhomerunstatusmonitor-1.1.0.8237-x86.msi) |
+| [[images/windows-small.svg]] | 64-bit (x64) | 1.1.0 | [hdhomerunstatusmonitor-1.1.0.8237-x64.msi](https://github.com/djp952/hdhomeruntray/releases/download/1.1.0/hdhomerunstatusmonitor-1.1.0.8237-x64.msi) |
    
 [Release History](https://github.com/djp952/hdhomeruntray/wiki/Release-History)
 
